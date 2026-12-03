@@ -13,6 +13,9 @@ library(dplyr)
 # Student 03: import CSV into object named sales
 # Hint: readr::read_csv("MNGT379_Retail_Transactions_1200000.csv", show_col_types = FALSE)
 
+install.packages("readr")
+library(readr)
+sales <- readr::read_csv("MNGT379_Retail_Transactions_1200000.csv", show_col_types = FALSE)
 
 # Student 04: show first six rows
 
