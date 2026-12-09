@@ -18,6 +18,7 @@ library(readr)
 sales <- readr::read_csv("MNGT379_Retail_Transactions_1200000.csv", show_col_types = FALSE)
 
 # Student 04: show first six rows
+head(sales)
 
 # Student 05: show dataset dimensions
 
