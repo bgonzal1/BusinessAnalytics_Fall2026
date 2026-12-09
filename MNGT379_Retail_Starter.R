@@ -4,10 +4,11 @@
 setwd("/cloud/project")
 
 # Student 01: load ggplot2
-
+install.packages("ggplot2")
 library(ggplot2)
 
 # Student 02: load dplyr
+install.packages("dplyr")
 library(dplyr)
 
 # Student 03: import CSV into object named sales
@@ -26,6 +27,7 @@ nrow(sales)
 ncol(sales)
 
 # Student 06: show column names
+names(sales)
 
 # Student 07: total Sales
 
