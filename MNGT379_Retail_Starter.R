@@ -21,6 +21,9 @@ sales <- readr::read_csv("MNGT379_Retail_Transactions_1200000.csv", show_col_typ
 head(sales)
 
 # Student 05: show dataset dimensions
+nrow(sales)
+
+ncol(sales)
 
 # Student 06: show column names
 
