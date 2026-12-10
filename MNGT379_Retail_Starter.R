@@ -37,7 +37,7 @@ SalesStatistics <- sales  %>%
 SalesStatistics
 
 # Student 08: average Sales
-
+mean(sales$Sales, na.rm = TRUE)
 
 # Student 09: maximum Sales
 
