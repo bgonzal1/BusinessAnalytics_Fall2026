@@ -30,8 +30,14 @@ ncol(sales)
 names(sales)
 
 # Student 07: total Sales
+SalesStatistics <- sales  %>%
+  summarise(sum_value = sum(Sales, na.rm = TRUE)
+              )
+
+SalesStatistics
 
 # Student 08: average Sales
+
 
 # Student 09: maximum Sales
 
