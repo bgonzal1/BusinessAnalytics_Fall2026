@@ -47,7 +47,8 @@ mean(sales$Sales, na.rm = TRUE)
 countbycategory <- sales %>% count(Category, sort = TRUE)
 
 print(countbycategory)
-  
+#added a branch for student 11
+
 # Student 12: total Sales by Category
 
 # Student 13: histogram of Sales (consider a log scale or limit for readability)
