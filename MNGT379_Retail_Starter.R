@@ -44,6 +44,10 @@ mean(sales$Sales, na.rm = TRUE)
 # Student 10: minimum Sales
 
 # Student 11: transaction count by Category
+countbycategory <- sales %>% count(Category, sort = TRUE)
+
+print(countbycategory)
+#added a branch for student 11
 
 # Student 12: total Sales by Category
 
