@@ -42,6 +42,7 @@ mean(sales$Sales, na.rm = TRUE)
 # Student 09: maximum Sales
 
 # Student 10: minimum Sales
+min(sales$Sales, na.rm = TRUE)
 
 # Student 11: transaction count by Category
 
@@ -60,3 +61,5 @@ mean(sales$Sales, na.rm = TRUE)
 # Student 18: write 2-3 business insights as R comments
 
 # Student 19: run entire script, check for errors, and summarize results
+
+
