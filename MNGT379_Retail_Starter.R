@@ -43,6 +43,7 @@ mean(sales$Sales, na.rm = TRUE)
 # Calculate maximum sales
 max(sales$Sales, na.rm = TRUE)
 
+
 # Student 10: minimum Sales
 
 # Student 11: transaction count by Category
