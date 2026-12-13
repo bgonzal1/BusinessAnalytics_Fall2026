@@ -40,6 +40,9 @@ SalesStatistics
 mean(sales$Sales, na.rm = TRUE)
 
 # Student 09: maximum Sales
+# Calculate maximum sales
+max(sales$Sales, na.rm = TRUE)
+
 
 # Student 10: minimum Sales
 min(sales$Sales, na.rm = TRUE)
